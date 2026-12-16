@@ -4,150 +4,234 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Projects | Kenneth Nim</title>
+  <meta name="description" content="Engineering projects by Kenneth Nim: CNC/CAM rover chassis, solar aircraft fuselage, Chem-E Car, pneumatic robot, aircraft drag calculator, and drone build.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <nav>
-  <a href="index.html">Home</a>
-  <a href="projects.html" class="active">Projects</a>
-  <a href="experience.html">Experience</a>
-  <a href="resume.html">Resume</a>
-  <a href="contact.html">Contact</a>
-</nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="experience.html">Experience</a>
+    <a href="resume.html">Resume</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 
-
-  <!-- Skills banner at the top -->
-  <section class="section">
-    <h2>Skills Used Across Projects</h2>
+  <section class="section" id="top">
+    <h1>Projects</h1>
     <div class="card">
-      <span class="pill">SolidWorks</span>
-      <span class="pill">Fusion 360</span>
-      <span class="pill">Fusion 360 CAM</span>
-      <span class="pill">CNC Machining</span>
-      <span class="pill">3D Printing</span>
-      <span class="pill">Mechanical Fabrication</span>
-      <span class="pill">Band Saw</span>
-      <span class="pill">Laser Cutting</span>
-      <span class="pill">Assembly & Fit</span>
-      <span class="pill">Testing & Iteration</span>
-    </div>
-
-    <div class="card" style="margin-top:14px;">
-      <strong>Jump to details:</strong>
+      <strong>Jump to:</strong>
       <div class="toc">
-        <a href="#legacy">Legacy Robotics</a>
+        <a href="#legacy">Legacy Robotics (CNC/CAM)</a>
+        <a href="#solar">UCI Solar Airplane</a>
         <a href="#cheme">Chem-E Car</a>
-        <a href="#drone">Peterworks Drone</a>
+        <a href="#pneumatic">Autonomous Pneumatic Robot</a>
+        <a href="#drag">Aircraft Drag Calculator</a>
+        <a href="#drone">PeterWorks Drone</a>
       </div>
     </div>
   </section>
 
-  <hr class="hr"/>
+  <!-- ===== LEGACY ROBOTICS ===== -->
+  <section class="section detail" id="legacy">
+    <div class="card">
+      <h2>Legacy Robotics: CNC Rover Chassis</h2>
+      <p class="muted"><strong>Role:</strong> Manufacturing Team Member | September 2025 – June 2026</p>
 
-  <!-- Expanded details -->
-<section class="section detail" id="legacy">
-    <div class="card" style="padding: 30px;">
-      <h2 style="margin-top: 0; margin-bottom: 5px;">Legacy Robotics — Rover Manufacturing</h2>
-      <p class="muted" style="margin-top: 0; margin-bottom: 10px;"><strong>Role:</strong> Manufacturing Team Member | September 2025 – Present</p>
-      
-      <div style="margin-bottom: 20px; display: flex; flex-wrap: wrap; gap: 8px;">
-        <span class="pill">SolidWorks</span>
+      <div class="pills">
         <span class="pill">Fusion 360 CAM</span>
-        <span class="pill">CNC Machining</span>
-        <span class="pill">Manual Lathe</span>
-        <span class="pill">Laser Cutting</span>
-        <span class="pill">6061 Aluminum</span>
-        <span class="pill">Carbon Fiber</span>
+        <span class="pill">Haas CNC</span>
+        <span class="pill">Manual Mill</span>
+        <span class="pill">Sheet-Metal Brake</span>
+        <span class="pill">Workholding</span>
+        <span class="pill">Aluminum</span>
+        <span class="pill">FEA</span>
       </div>
 
-      <h3 style="border-bottom: 1px solid #444; padding-bottom: 5px; margin-bottom: 8px;">The Objective</h3>
-      <p style="margin-top: 0;">Support the end-to-end manufacturing and assembly of high-performance rover components, ensuring design intent is met through precise machining and material selection.</p>
+      <h3>The Objective</h3>
+      <p>Machine a 10-lb aluminum chassis for our University Rover Challenge rover, and plan how each part would be made, from what material, and on what timeline for each subteam.</p>
 
-      <h3 style="border-bottom: 1px solid #444; padding-bottom: 5px; margin-top: 25px; margin-bottom: 8px;">Manufacturing & Machining</h3>
-      <img src="assets/LegacyCAMPic.png" alt="Legacy Robotics CAM Toolpath" style="width: 100%; max-height: 400px; object-fit: contain; background-color: #fff; border-radius: 8px; margin-top: 0; margin-bottom: 15px;">
-      <p style="margin-top: 0;">I operated a variety of industrial machinery, including <strong>CNC mills and lathes</strong>, to produce flight-ready parts. By using <strong>Fusion 360 CAM</strong>, I translated complex CAD geometries into optimized toolpaths, maintaining tight tolerances across aluminum and 3D-printed nylon components.</p>
+      <h3>CAM Programming &amp; Machining</h3>
+      <img class="detail-img" src="assets/LegacyCAMPic.png" alt="Fusion 360 CAM toolpaths for the rover chassis">
+      <p>I learned Fusion 360 CAM for this part, generated the toolpaths, and cut the chassis on a Haas CNC, then finished it on a manual mill and sheet-metal brake. My team lead reviewed the program and gave me 12 changes, which I worked through one by one. One example: the small holes started as a drilling cycle, and I switched them to a helical toolpath because end mills don't plunge well.</p>
+      <ul>
+        <li><strong>Tooling:</strong> 4 mm single-flute carbide end mill, cutting dry. A single flute gives chips the most room to escape without coolant.</li>
+        <li><strong>Feeds and speeds:</strong> 15,000 RPM, 660 mm/min cutting feed, 175 mm/min plunge, ~1 mm stepdown, 1.25 mm max stepover (about 0.044 mm chip load per tooth).</li>
+        <li><strong>Workholding:</strong> I screwed the sheet to the spoilboard all around the part. That cut vibration and removed the need for tabs, which saved cleanup time.</li>
+        <li><strong>Result:</strong> The chassis came off the machine with no broken tools and fit the assembly.</li>
+      </ul>
 
-      <h3 style="border-bottom: 1px solid #444; padding-bottom: 5px; margin-top: 25px; margin-bottom: 8px;">Assembly & Integration</h3>
-      <img src="assets/LegacyAssembly.png" alt="Legacy Robotics Rover Assembly" style="width: 100%; max-height: 400px; object-fit: contain; background-color: #fff; border-radius: 8px; margin-top: 0; margin-bottom: 15px;">
-      <p style="margin-top: 0;">A key part of my role involved aligning manufacturing constraints with the requirements of various subteams. I worked closely with designers to iterate on <strong>SolidWorks</strong> models, ensuring that components—ranging from carbon fiber chassis elements to laser-cut brackets—could be assembled efficiently and survived rigorous testing.</p>
+      <h3>Assembly &amp; Test Fixture</h3>
+      <img class="detail-img" src="assets/LegacyAssembly.png" alt="Legacy Robotics rover assembly">
+      <p>I co-built a lunar lander test fixture with defined fastener tolerances to check fit and alignment for the System Acceptance Review, and co-ran FEA on the rocker-bogie suspension root (4.1 factor of safety under 169 N per side).</p>
 
-      <a class="btn" href="#top" onclick="window.scrollTo(0,0); return false;" style="display: inline-block; margin-top: 20px; margin-left: 0px;">Back to top</a>
+      <h3>What I'd Do Differently</h3>
+      <p>Design for the machine earlier: fewer holes to cut fewer operations, and inside-corner radii that match the end mill, since an end mill can't cut a sharp inside corner.</p>
+
+      <a class="btn" href="#top">Back to top</a>
     </div>
-</section>
+  </section>
 
-<section class="section detail" id="cheme">
-    <div class="card" style="padding: 30px;">
-      <h2 style="margin-top: 0; margin-bottom: 5px;">UC Irvine Chem-E Car Project</h2>
-      <p class="muted" style="margin-top: 0; margin-bottom: 5px;"><strong>Role:</strong> Mechanical Team Member | June 2025 – Present</p>
-      
-      <div style="margin-bottom: 20px; display: flex; flex-wrap: wrap; gap: 8px;">
+  <!-- ===== SOLAR AIRPLANE ===== -->
+  <section class="section detail" id="solar">
+    <div class="card">
+      <h2>UCI Solar Airplane: Fuselage</h2>
+      <p class="muted"><strong>Role:</strong> Fuselage Subteam Lead | May 2026 – Present</p>
+
+      <div class="pills">
+        <span class="pill">Team Lead (5)</span>
+        <span class="pill">SolidWorks FEA</span>
+        <span class="pill">Hand Fabrication</span>
+        <span class="pill">Balsa / Aircraft Plywood</span>
+        <span class="pill">Carbon Fiber</span>
+        <span class="pill">Monokote</span>
+      </div>
+
+      <h3>The Objective</h3>
+      <p>Design and build a semi-monocoque fuselage for a 15-lb solar aircraft: large enough to hold all the electronics, light enough to fly on solar power.</p>
+
+      <h3>Building Without Production Equipment</h3>
+      <p>We didn't have the equipment a company would, so every part was cut and built by hand from balsa stringers, aircraft plywood, carbon fiber, and Monokote skin. When the electronics didn't fit as planned during the build, I moved a bulkhead to make room. I split the work by posting a weekly task list and letting each teammate pick the tasks they wanted to learn, and I coordinated interfaces with the aero and propulsion subteams.</p>
+
+      <h3>Landing-Gear Mount Analysis</h3>
+      <p>I co-ran SolidWorks FEA on the landing-gear mounts under a 3g landing load (~45 lbf) and selected aircraft plywood at a 1.8 factor of safety. Aircraft usually design around 1.5; I went higher because wood varies piece to piece and glue joints aren't perfect. Plywood also absorbs a landing impact better than brittle carbon fiber and is easier to bolt to.</p>
+
+      <h3>Result</h3>
+      <p>The aircraft flew and landed successfully at a final weight of 15 lb. Next time I'd prototype the tight-fit areas earlier, so packaging problems show up before the final build.</p>
+
+      <a class="btn" href="#top">Back to top</a>
+    </div>
+  </section>
+
+  <!-- ===== CHEM-E CAR ===== -->
+  <section class="section detail" id="cheme">
+    <div class="card">
+      <h2>UC Irvine Chem-E Car</h2>
+      <p class="muted"><strong>Role:</strong> Mechanical Team Member | June 2025 – June 2026</p>
+
+      <div class="pills">
         <span class="pill">SolidWorks</span>
         <span class="pill">3D Printing</span>
-        <span class="pill">Mechanical Fabrication</span>
-        <span class="pill">CAD</span>
-        <span class="pill">Systems Integration</span>
+        <span class="pill">Packaging &amp; Integration</span>
+        <span class="pill">Test-Fit Prototyping</span>
       </div>
 
-      <h3 style="border-bottom: 1px solid #444; padding-bottom: 5px; margin-bottom: 8px;">The Objective</h3>
-      <p style="margin-top: 0;">Design and integrate the mechanical systems—including the chassis, powertrain, and battery enclosures—for a competition-ready chemically powered vehicle.</p>
+      <h3>The Objective</h3>
+      <p>Design and integrate the mechanical systems, including the chassis, powertrain, reaction chambers, and battery enclosures, for a competition-ready chemically powered vehicle.</p>
 
-      <h3 style="border-bottom: 1px solid #444; padding-bottom: 5px; margin-top: 25px; margin-bottom: 8px;">Design & Integration</h3>
-            <img src="assets/chem-e-car-cad.png" alt="Chem-E Car CAD Model" style="width: 100%; max-height: 400px; object-fit: contain; background-color: #fff; border-radius: 8px; margin-top: 0; margin-bottom: 15px;">
-      <p style="margin-top: 0;">Using <strong>SolidWorks</strong>, I modeled the vehicle's core structural components, ensuring precise spatial packaging for the chemical reaction housings. I coordinated heavily with the electrical subteam to optimize wiring layouts, PCB placement, and motor integration within the physical constraints of the chassis.</p>
+      <h3>Design &amp; Integration</h3>
+      <img class="detail-img" src="assets/chem-e-car-cad.png" alt="Chem-E Car CAD model">
+      <p>I modeled the vehicle's core structure in <strong>SolidWorks</strong> and packaged the wiring, PCB, motors, and reaction hardware from partner teams into the chassis. I asked each team for envelope dimensions, kept an assembly model with everyone's latest parts, and 3D-printed prototypes to test fit before committing to final parts.</p>
 
-      <h3 style="border-bottom: 1px solid #444; padding-bottom: 5px; margin-top: 25px; margin-bottom: 8px;">Manufacturing & Assembly</h3>
-            <div style="display: flex; gap: 20px; margin-top: 0; margin-bottom: 15px;">
-        <img src="assets/chem-e-car-left.jpeg" alt="Chem-E Car Left Profile" style="flex: 1; min-width: 0; border-radius: 8px; object-fit: cover; height: 300px;">
-        <img src="assets/chem-e-car-right.jpeg" alt="Chem-E Car Right Profile" style="flex: 1; min-width: 0; border-radius: 8px; object-fit: cover; height: 300px;">
+      <h3>Manufacturing &amp; Assembly</h3>
+      <div class="img-pair">
+        <img src="assets/chem-e-car-left.jpeg" alt="Chem-E Car left side">
+        <img src="assets/chem-e-car-right.jpeg" alt="Chem-E Car right side">
       </div>
-      <p style="margin-top: 0;">The final components were manufactured using a combination of 3D printing and mechanical fabrication to meet strict competition weight and safety constraints.</p>
 
-      <h3 style="border-bottom: 1px solid #444; padding-bottom: 5px; margin-top: 25px; margin-bottom: 8px;">Engineering Challenge: Resolving the Drift</h3>
-      <p style="margin-top: 0;">Previous iterations of the vehicle suffered from a persistent drift issue that negatively affected competition scoring. I analyzed the steering and alignment geometry, redesigning the component interfaces to ensure straight-line tracking. This mechanical overhaul significantly improved the vehicle's predictability and overall performance.</p>
-      
-      <a class="btn" href="#top" onclick="window.scrollTo(0,0); return false;" style="display: inline-block; margin-top: 20px; margin-left: 0px;">Back to top</a>
+      <h3>Problem: Enclosure Holes Didn't Line Up</h3>
+      <p>During assembly, the battery enclosure's holes didn't align with holes already drilled in the chassis. I measured both parts separately, found the offset, and traced it to a dimension a partner team had changed. I redesigned the enclosure, reprinted it, and had it fitting within two days. The lesson: agree on interfaces in writing early and verify fit with real parts instead of trusting the model.</p>
+
+      <h3>Problem: Resolving the Drift</h3>
+      <p>Previous versions of the vehicle drifted, which hurt competition scoring. I analyzed the steering and alignment geometry and redesigned the component interfaces so the car tracked straight.</p>
+
+      <a class="btn" href="#top">Back to top</a>
     </div>
   </section>
 
-  
-<section class="section detail" id="peterworks">
-    <div class="card" style="padding: 30px;">
-      <h2 style="margin-top: 0; margin-bottom: 5px;">ASME PeterWorks — Drone Design & Build</h2>
-      <p class="muted" style="margin-top: 0; margin-bottom: 10px;"><strong>Role:</strong> Student Engineer | Sept 2025 – Dec 2025</p>
-      
-      <div style="margin-bottom: 20px; display: flex; flex-wrap: wrap; gap: 8px;">
+  <!-- ===== PNEUMATIC ROBOT ===== -->
+  <section class="section detail" id="pneumatic">
+    <div class="card">
+      <h2>Autonomous Pneumatic Robot (MAE 106)</h2>
+      <p class="muted"><strong>Role:</strong> Electrical Lead | April 2026 – June 2026</p>
+
+      <div class="pills">
+        <span class="pill">Arduino</span>
+        <span class="pill">MOSFET Switching</span>
+        <span class="pill">Solenoid Valve</span>
+        <span class="pill">DC-DC Converter</span>
+        <span class="pill">Soldering</span>
+        <span class="pill">Debugging</span>
+      </div>
+
+      <h3>The Objective</h3>
+      <p>Build a robot that hops forward with a pneumatic piston and steers with a servo on a closed heading loop, using a 12 V solenoid valve and an Arduino.</p>
+
+      <h3>Circuit</h3>
+      <img class="detail-img" src="assets/mae106-circuit-diagram.jpg" alt="Circuit diagram: Arduino, MOSFET, solenoid, servo, DC-DC converter, 12 V battery">
+      <p>I designed the circuit in TinkerCAD, proved it on a breadboard, then soldered it and assembled the pneumatic system. The Arduino can't supply the solenoid's current, so an N-channel MOSFET on the low side switches it. A DC-DC converter steps 12 V down to 6 V for the servo, and everything shares a common ground.</p>
+
+      <h3>Debugging Manual</h3>
+      <p>I wrote a multimeter test procedure for each of the five electrical components. My first MOSFET test only read the body diode, which doesn't prove the part switches, so I changed it: discharge the gate, charge it, then check for low drain-to-source resistance. When our code wouldn't upload during verification, we isolated components one at a time, found the Arduino board had failed, and replaced it.</p>
+
+      <h3>What I'd Do Differently</h3>
+      <p>Add a flyback diode across the solenoid coil to absorb the voltage spike at switch-off, and confirm the board's root cause instead of only replacing it.</p>
+
+      <a class="btn" href="#top">Back to top</a>
+    </div>
+  </section>
+
+  <!-- ===== DRAG CALCULATOR ===== -->
+  <section class="section detail" id="drag">
+    <div class="card">
+      <h2>Aircraft Drag Calculator (MAE 158)</h2>
+      <p class="muted"><strong>Role:</strong> Individual project | Fall 2026</p>
+
+      <div class="pills">
+        <span class="pill">MATLAB</span>
+        <span class="pill">SolidWorks</span>
+        <span class="pill">Component Drag Build-up</span>
+        <span class="pill">Curve Fitting</span>
+      </div>
+
+      <h3>The Objective</h3>
+      <p>Estimate drag for a 98,000-lb reconnaissance jet through takeoff, climb, cruise, descent, and landing, and find the cruise speed that maximizes time in cruise.</p>
+
+      <h3>Method</h3>
+      <p>I wrote a MATLAB script that builds up parasite drag component by component (wing, fuselage, tails, pylons, nacelles, landing gear), using curve fits I made of the textbook charts. I modeled the wing in SolidWorks from Boeing 737 airfoils to measure its wetted area, and checked the script against a published example before running my aircraft.</p>
+      <img class="detail-img" src="assets/mae158-cruise-drag.png" alt="Drag versus velocity at start of cruise">
+
+      <h3>Results</h3>
+      <p>Max L/D of 17.83 at 617 ft/s, where parasite and induced drag are equal. Landing gear is the largest drag source at takeoff and landing (34%), and induced drag is 48% of the total in climb.</p>
+      <img class="detail-img" src="assets/mae158-drag-breakdowns.png" alt="Drag breakdown by component for takeoff, climb, descent, and landing">
+
+      <a class="btn" href="#top">Back to top</a>
+    </div>
+  </section>
+
+  <!-- ===== PETERWORKS DRONE ===== -->
+  <section class="section detail" id="drone">
+    <div class="card">
+      <h2>ASME PeterWorks: Drone Design &amp; Build</h2>
+      <p class="muted"><strong>Role:</strong> Lead Mechanical Engineer | March 2025 – June 2025</p>
+
+      <div class="pills">
         <span class="pill">SolidWorks</span>
         <span class="pill">3D Printing</span>
         <span class="pill">Laser Cutting</span>
         <span class="pill">Soldering</span>
-        <span class="pill">Electronic Assembly</span>
-        <span class="pill">UAV Calibration</span>
       </div>
 
-      <h3 style="border-bottom: 1px solid #444; padding-bottom: 5px; margin-bottom: 8px;">The Objective</h3>
-      <p style="margin-top: 0;">Participate in a comprehensive engineering program to design, manufacture, and assemble a fully functional quadcopter drone from scratch, bridging the gap between theoretical CAD and physical fabrication.</p>
+      <h3>The Objective</h3>
+      <p>Design, fabricate, and assemble a working quadcopter from scratch.</p>
 
-      <h3 style="border-bottom: 1px solid #444; padding-bottom: 5px; margin-top: 25px; margin-bottom: 8px;">Design, Fabrication & Flight</h3>
-      <img src="assets/peterworks-drone.jpg" alt="Completed PeterWorks Drone" style="width: 100%; max-height: 400px; object-fit: contain; background-color: #fff; border-radius: 8px; margin-top: 0; margin-bottom: 15px;">
-      <p style="margin-top: 0;">I utilized <strong>SolidWorks</strong> to model custom frame components, optimizing for both weight and structural integrity. Through the program, I gained hands-on experience with <strong>3D printing</strong> and <strong>laser cutting</strong> to produce the chassis, ensuring all mounting points for motors and flight controllers were precisely aligned.</p>
-      <p style="margin-top: 10px;">The assembly phase involved precise <strong>soldering</strong> of the power distribution board and wiring of the flight electronics. I performed system calibrations and motor testing to ensure flight stability, culminating in a successful flight demonstration that validated the mechanical and electronic integration.</p>
+      <h3>Design, Fabrication &amp; Flight</h3>
+      <img class="detail-img" src="assets/peterworks-drone.jpg" alt="Completed PeterWorks drone">
+      <p>I led the SolidWorks design of the frame, housing units, landing legs, blade guards, and motor mounts, and selected 5-inch propellers and 1500 KV motors for a balance of stability, speed, and torque. We fabricated the parts by laser cutting and 3D printing, and I fixed misalignments by revising the CAD models. I soldered the power distribution board and flight electronics, then calibrated and tested the motors before a successful flight.</p>
 
-      <a class="btn" href="#top" onclick="window.scrollTo(0,0); return false;" style="display: inline-block; margin-top: 20px; margin-left: 0px;">Back to top</a>
+      <a class="btn" href="#top">Back to top</a>
     </div>
-</section>
+  </section>
 
-  
-<footer>
-  <p><strong>Kenneth Nim</strong></p>
-  <p>
-    <a href="mailto:knim714@gmail.com">Email</a> |
-    <a href="https://www.linkedin.com/in/kenneth-nim-808548280" target="_blank">LinkedIn</a> |
-    <a href="https://github.com/knim0304" target="_blank">GitHub</a>
-  </p>
-  <p>© 2026 Kenneth Nim</p>
-</footer>
+  <footer>
+    <p><strong>Kenneth Nim</strong></p>
+    <p>
+      <a href="mailto:knnthjn345@gmail.com">Email</a> |
+      <a href="https://www.linkedin.com/in/kenneth-nim-808548280" target="_blank" rel="noopener">LinkedIn</a> |
+      <a href="https://github.com/knim0304" target="_blank" rel="noopener">GitHub</a>
+    </p>
+    <p>© 2026 Kenneth Nim</p>
+  </footer>
 
-  
 </body>
 </html>

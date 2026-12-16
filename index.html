@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kenneth Nim | Engineering Portfolio</title>
+  <title>Kenneth Nim | Manufacturing &amp; Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Kenneth Nim, UC Irvine mechanical engineering student focused on manufacturing engineering: CNC/CAM, inspection, GD&amp;T, and hands-on fabrication for aerospace and automotive hardware.">
   <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -18,42 +19,35 @@
   </nav>
 
   <!-- ===== HERO SECTION ===== -->
-  <header class="section" style="display:flex; flex-wrap:wrap; align-items:center; gap:40px;">
+  <header class="section hero">
 
-    <!-- Left Text Column -->
-    <div style="flex:1; min-width:280px;">
+    <div class="hero-text">
       <h1>Kenneth Nim</h1>
 
       <p class="muted">
-        <strong>Engineering Student | Mechanical Engineering</strong>
+        <strong>Mechanical Engineering, UC Irvine | Graduating December 2027</strong>
       </p>
 
       <p>
-        I build hands-on mechanical projects and I’m interested in design and prototyping internships.
-        I’m especially interested in aerospace and automotive environments where I can contribute to
-        design, manufacturing, and test-driven iteration.
+        I like turning designs into hardware on the shop floor. I've inspected 200 aerospace parts a week
+        at an AS9100/ISO 9001 certified machine shop, programmed CAM toolpaths and machined a rover chassis
+        on a Haas CNC, and led the fuselage build for a solar aircraft that flew.
       </p>
 
       <p class="muted">
-        Target roles: Mechanical Engineering Intern • Manufacturing Engineering Intern • 
-        Product Development / R&D Intern • Test / Validation Intern
+        Looking for: Manufacturing Engineering Intern / Co-op roles in aerospace and automotive
       </p>
 
-      <div style="margin-top:20px;">
+      <div class="btn-row">
         <a class="btn" href="resume.html">View Resume</a>
-        <a class="btn" href="projects.html" style="margin-left:8px;">View Projects</a>
-        <a class="btn" href="mailto:knim714@gmail.com" style="margin-left:8px;">Email</a>
-        <a class="btn" href="https://www.linkedin.com/in/kenneth-nim-808548280" target="_blank" style="margin-left:8px;">LinkedIn</a>
+        <a class="btn" href="projects.html">View Projects</a>
+        <a class="btn" href="mailto:knnthjn345@gmail.com">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/kenneth-nim-808548280" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
 
-    <!-- Right Image Column -->
-    <div style="flex:0 0 260px; text-align:center;">
-      <img 
-        src="assets/headshot.png" 
-        alt="Kenneth Nim headshot"
-        style="width:260px; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.4);"
-      >
+    <div class="hero-photo">
+      <img src="assets/headshot.png" alt="Kenneth Nim headshot">
     </div>
 
   </header>
@@ -62,66 +56,80 @@
   <section class="section">
     <h2>Skills</h2>
 
-    <div class="card">
-      <h3>CAD / CAM</h3>
-      <span class="pill">SolidWorks</span>
-      <span class="pill">Fusion 360</span>
-      <span class="pill">Fusion 360 CAM</span>
-      <span class="pill">CSWA (SolidWorks)</span>
-    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>Manufacturing</h3>
+        <span class="pill">Haas CNC</span>
+        <span class="pill">CAM Programming</span>
+        <span class="pill">Manual Mill &amp; Lathe</span>
+        <span class="pill">Sheet Metal</span>
+        <span class="pill">Laser Cutting</span>
+        <span class="pill">3D Printing</span>
+        <span class="pill">Welding</span>
+      </div>
 
-    <div class="card" style="margin-top:20px;">
-      <h3>Manufacturing / Fabrication</h3>
-      <span class="pill">CNC Machining</span>
-      <span class="pill">3D Printing</span>
-      <span class="pill">Mechanical Fabrication</span>
-      <span class="pill">Sandblasting</span>
-      <span class="pill">Soldering</span>
-    </div>
+      <div class="card">
+        <h3>Quality &amp; Engineering</h3>
+        <span class="pill">GD&amp;T</span>
+        <span class="pill">Tolerancing</span>
+        <span class="pill">DFM</span>
+        <span class="pill">Quality Inspection</span>
+        <span class="pill">FEA</span>
+      </div>
 
-    <div class="card" style="margin-top:20px;">
-      <h3>Technical Tools</h3>
-      <span class="pill">MATLAB</span>
-      <span class="pill">Microsoft Excel</span>
-      <span class="pill">Global Shop Solutions</span>
+      <div class="card">
+        <h3>Software</h3>
+        <span class="pill">Fusion 360 (CAD/CAM)</span>
+        <span class="pill">SolidWorks (CSWA)</span>
+        <span class="pill">Global Shop Solutions (ERP)</span>
+        <span class="pill">ANSYS</span>
+        <span class="pill">MATLAB</span>
+        <span class="pill">Excel</span>
+      </div>
     </div>
   </section>
 
-   <!-- Project cards -->
-<section class="section">
-    <h2>Overview</h2>
-        <div class="grid" style="display: flex; flex-wrap: nowrap; gap: 20px; align-items: stretch; width: 100%;">
+  <!-- ===== FEATURED PROJECTS ===== -->
+  <section class="section">
+    <h2>Featured Projects</h2>
+    <div class="grid">
 
-      <div class="card" style="flex: 1; min-width: 0;">
-        <img src="assets/LegacyAssembly.png" alt="Legacy Robotics Assembly" style="width:100%; height:160px; object-fit:cover; border-radius:8px; margin-bottom:12px;">
-        <h3 style="margin-top:0;">Legacy Robotics</h3>
-        <p class="muted">Manufacturing team member for rover components (metal, composites, and printed parts).</p>
-        <p class="kv"><strong>Tools:</strong> SolidWorks, Fusion 360 CAM, CNC/lathe, laser cutter</p>
-        <a class="btn" href="projects.html#legacy">View details</a>
-      </div>
+      <div class="card">
+        <img class="thumb" src="assets/LegacyCAMPic.png" alt="Fusion 360 CAM toolpath for the Legacy Robotics chassis">
+        <h3>Legacy Robotics</h3>
+        <p class="muted">Programmed Fusion 360 CAM toolpaths and machined a 10-lb aluminum rover chassis on a Haas CNC.</p>
+        <p class="kv"><strong>Tools:</strong> Fusion 360 CAM, Haas CNC, mill, sheet-metal brake</p>
+        <a class="btn" href="projects.html#legacy">View details</a>
+      </div>
 
-      <div class="card" style="flex: 1; min-width: 0;">
-        <img src="assets/chem-e-car-cad.png" alt="Chem-E Car CAD Model" style="width:100%; height:160px; object-fit:contain; background-color: #fff; border-radius:8px; margin-bottom:12px;">
-        <h3 style="margin-top:0;">UC Irvine Chem-E Car</h3>
-        <p class="muted">Mechanical systems design + integration for a competition-ready vehicle.</p>
-        <p class="kv"><strong>Tools:</strong> SolidWorks, 3D printing, cross-team integration</p>
-        <a class="btn" href="projects.html#cheme">View details</a>
-      </div>
+      <div class="card">
+        <div class="thumb thumb-text">15-lb solar aircraft<br>Fuselage subteam lead</div>
+        <h3>UCI Solar Airplane</h3>
+        <p class="muted">Led 5 people building a semi-monocoque fuselage by hand; the aircraft flew and landed successfully.</p>
+        <p class="kv"><strong>Tools:</strong> SolidWorks FEA, balsa, aircraft plywood, carbon fiber</p>
+        <a class="btn" href="projects.html#solar">View details</a>
+      </div>
 
-      <div class="card" style="flex: 1; min-width: 0;">
-        <img src="assets/peterworks-drone.jpg" alt="3D Printed Peterworks Drone" style="width:100%; height:160px; object-fit:cover; border-radius:8px; margin-bottom:12px;">
-        <h3 style="margin-top:0;">Peterworks Drone Project</h3>
-        <p class="muted">Led mechanical design + fabrication; iterated CAD to fix fit and alignment issues.</p>
-        <p class="kv"><strong>Tools:</strong> SolidWorks, laser cutting, 3D printing</p>
-        <a class="btn" href="projects.html#drone">View details</a>
-      </div>
+      <div class="card">
+        <img class="thumb thumb-contain" src="assets/chem-e-car-cad.png" alt="Chem-E Car CAD model">
+        <h3>UC Irvine Chem-E Car</h3>
+        <p class="muted">Designed and packaged the chassis, powertrain, and battery enclosures for a competition vehicle.</p>
+        <p class="kv"><strong>Tools:</strong> SolidWorks, 3D printing, cross-team integration</p>
+        <a class="btn" href="projects.html#cheme">View details</a>
+      </div>
 
-    </div>
-  </section>
+    </div>
+    <p style="margin-top:20px;"><a class="btn" href="projects.html">See all 6 projects</a></p>
+  </section>
 
-  <!-- ===== FOOTER ===== -->
   <footer>
-    © 2026 Kenneth Nim | Mechanical Engineering
+    <p><strong>Kenneth Nim</strong></p>
+    <p>
+      <a href="mailto:knnthjn345@gmail.com">Email</a> |
+      <a href="https://www.linkedin.com/in/kenneth-nim-808548280" target="_blank" rel="noopener">LinkedIn</a> |
+      <a href="https://github.com/knim0304" target="_blank" rel="noopener">GitHub</a>
+    </p>
+    <p>© 2026 Kenneth Nim</p>
   </footer>
 
 </body>
