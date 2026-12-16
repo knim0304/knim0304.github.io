@@ -253,3 +253,6 @@ img{ max-width:100%; }
   nav{ gap:8px; padding:12px 8px; flex-wrap:wrap; }
   .viewer{ height:600px; }
 }
+
+.team-img{ max-height:520px; object-fit:cover; background:none; }
+video.detail-img{ background:#000; }

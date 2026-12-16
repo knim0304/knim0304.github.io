@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Projects | Kenneth Nim</title>
-  <meta name="description" content="Engineering projects by Kenneth Nim: CNC/CAM rover chassis, solar aircraft fuselage, Chem-E Car, pneumatic robot, aircraft drag calculator, and drone build.">
+  <meta name="description" content="Engineering projects by Kenneth Nim: CNC/CAM rover chassis, solar aircraft fuselage, Chem-E Car, robotic walker, pneumatic robot, aircraft drag calculator, and drone build.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -25,6 +25,7 @@
         <a href="#legacy">Legacy Robotics (CNC/CAM)</a>
         <a href="#solar">UCI Solar Airplane</a>
         <a href="#cheme">Chem-E Car</a>
+        <a href="#walker">MAE 183 Robotic Walker</a>
         <a href="#pneumatic">Autonomous Pneumatic Robot</a>
         <a href="#drag">Aircraft Drag Calculator</a>
         <a href="#drone">PeterWorks Drone</a>
@@ -134,6 +135,41 @@
 
       <h3>Problem: Resolving the Drift</h3>
       <p>Previous versions of the vehicle drifted, which hurt competition scoring. I analyzed the steering and alignment geometry and redesigned the component interfaces so the car tracked straight.</p>
+
+      <a class="btn" href="#top">Back to top</a>
+    </div>
+  </section>
+
+  <!-- ===== MAE 183 WALKER ===== -->
+  <section class="section detail" id="walker">
+    <div class="card">
+      <h2>Robotic Walker (MAE 183)</h2>
+      <p class="muted"><strong>Role:</strong> Mechanical Design &amp; Fabrication, 4-person team | April 2026 – June 2026</p>
+
+      <div class="pills">
+        <span class="pill">Four-Bar Linkages</span>
+        <span class="pill">SolidWorks Motion Study</span>
+        <span class="pill">GeoGebra</span>
+        <span class="pill">Laser Cutting</span>
+        <span class="pill">3D Printing</span>
+        <span class="pill">Arduino</span>
+      </div>
+
+      <h3>The Objective</h3>
+      <p>Design and build a computer-controlled walking robot that can be driven remotely over Bluetooth and follow a track on its own with IR sensors.</p>
+
+      <h3>Walking Test</h3>
+      <video class="detail-img" controls muted playsinline preload="metadata" poster="assets/mae183-walker-poster.jpg">
+        <source src="assets/mae183-walker.mp4" type="video/mp4">
+        Your browser can't play this video.
+      </video>
+
+      <h3>Linkage Design &amp; Fabrication</h3>
+      <p>The legs run on four-bar linkages. We modeled the linkages and ran motion studies in GeoGebra and SolidWorks to check the leg path, center of gravity, and overall motion before cutting parts. I worked on the mechanical design and CAD and fabricated the frame and legs from laser-cut wood and 3D-printed parts.</p>
+
+      <h3>Integration &amp; Testing</h3>
+      <p>The walker runs on an Arduino with Bluetooth, DC motors, battery power, and IR sensors. We built a one-sided prototype first, then the full system, and worked through mechanical, electrical, balance, and drivetrain problems as they showed up in testing.</p>
+      <img class="detail-img team-img" src="assets/mae183-walker-team.jpg" alt="MAE 183 team holding the finished robotic walker">
 
       <a class="btn" href="#top">Back to top</a>
     </div>

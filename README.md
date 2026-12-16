@@ -9,7 +9,7 @@ Live site: https://knim0304.github.io
 | Page | Contents |
 |---|---|
 | Home | Summary, skills, featured projects |
-| Projects | Legacy Robotics CNC/CAM chassis, UCI Solar Airplane fuselage, Chem-E Car, MAE 106 pneumatic robot, MAE 158 aircraft drag calculator, PeterWorks drone |
+| Projects | Legacy Robotics CNC/CAM chassis, UCI Solar Airplane fuselage, Chem-E Car, MAE 183 robotic walker, MAE 106 pneumatic robot, MAE 158 aircraft drag calculator, PeterWorks drone |
 | Experience | Ames Machine manufacturing engineering internship, leadership |
 | Resume | Current resume (PDF) |
 | Contact | Email, LinkedIn, GitHub |
