@@ -25,8 +25,8 @@
         <a href="#legacy">Legacy Robotics (CNC/CAM)</a>
         <a href="#solar">UCI Solar Airplane</a>
         <a href="#cheme">Chem-E Car</a>
-        <a href="#walker">MAE 183 Robotic Walker</a>
         <a href="#pneumatic">Autonomous Pneumatic Robot</a>
+        <a href="#walker">Robotic Walker</a>
         <a href="#drag">Aircraft Drag Calculator</a>
         <a href="#drone">PeterWorks Drone</a>
       </div>
@@ -140,41 +140,6 @@
     </div>
   </section>
 
-  <!-- ===== MAE 183 WALKER ===== -->
-  <section class="section detail" id="walker">
-    <div class="card">
-      <h2>Robotic Walker (MAE 183)</h2>
-      <p class="muted"><strong>Role:</strong> Mechanical Design &amp; Fabrication, 4-person team | April 2026 – June 2026</p>
-
-      <div class="pills">
-        <span class="pill">Four-Bar Linkages</span>
-        <span class="pill">SolidWorks Motion Study</span>
-        <span class="pill">GeoGebra</span>
-        <span class="pill">Laser Cutting</span>
-        <span class="pill">3D Printing</span>
-        <span class="pill">Arduino</span>
-      </div>
-
-      <h3>The Objective</h3>
-      <p>Design and build a computer-controlled walking robot that can be driven remotely over Bluetooth and follow a track on its own with IR sensors.</p>
-
-      <h3>Walking Test</h3>
-      <video class="detail-img" controls muted playsinline preload="metadata" poster="assets/mae183-walker-poster.jpg">
-        <source src="assets/mae183-walker.mp4" type="video/mp4">
-        Your browser can't play this video.
-      </video>
-
-      <h3>Linkage Design &amp; Fabrication</h3>
-      <p>The legs run on four-bar linkages. We modeled the linkages and ran motion studies in GeoGebra and SolidWorks to check the leg path, center of gravity, and overall motion before cutting parts. I worked on the mechanical design and CAD and fabricated the frame and legs from laser-cut wood and 3D-printed parts.</p>
-
-      <h3>Integration &amp; Testing</h3>
-      <p>The walker runs on an Arduino with Bluetooth, DC motors, battery power, and IR sensors. We built a one-sided prototype first, then the full system, and worked through mechanical, electrical, balance, and drivetrain problems as they showed up in testing.</p>
-      <img class="detail-img team-img" src="assets/mae183-walker-team.jpg" alt="MAE 183 team holding the finished robotic walker">
-
-      <a class="btn" href="#top">Back to top</a>
-    </div>
-  </section>
-
   <!-- ===== PNEUMATIC ROBOT ===== -->
   <section class="section detail" id="pneumatic">
     <div class="card">
@@ -202,6 +167,35 @@
 
       <h3>What I'd Do Differently</h3>
       <p>Add a flyback diode across the solenoid coil to absorb the voltage spike at switch-off, and confirm the board's root cause instead of only replacing it.</p>
+
+      <a class="btn" href="#top">Back to top</a>
+    </div>
+  </section>
+
+  <!-- ===== MAE 183 WALKER ===== -->
+  <section class="section detail" id="walker">
+    <div class="card">
+      <h2>Robotic Walker (MAE 183)</h2>
+      <p class="muted"><strong>Role:</strong> Linkage Design &amp; Fabrication | April 2026 – June 2026</p>
+
+      <div class="pills">
+        <span class="pill">Four-Bar Linkages</span>
+        <span class="pill">Motion Study</span>
+        <span class="pill">GeoGebra</span>
+        <span class="pill">SolidWorks</span>
+        <span class="pill">Laser Cutting</span>
+        <span class="pill">3D Printing</span>
+      </div>
+
+      <h3>The Objective</h3>
+      <p>Build a computer-controlled walking robot that a team could drive by remote control and that could also follow a track on its own.</p>
+
+      <h3>Walking Test</h3>
+      <video class="detail-img" src="assets/mae183-walker.mp4" poster="assets/mae183-walker-poster.jpg" controls muted loop playsinline preload="metadata"></video>
+
+      <h3>My Part: Linkages and Fabrication</h3>
+      <p>I modeled the four-bar leg linkages in GeoGebra and SolidWorks and ran motion studies to check the leg path, the center of gravity, and how the whole walker would move before we cut parts. I then fabricated the linkages and frame from laser-cut wood and 3D-printed parts and assembled them.</p>
+      <p>The team built a one-sided prototype first, then the full walker, and worked through mechanical, balance, and drivetrain problems along the way. The finished robot uses an Arduino with Bluetooth for remote control, DC motors on battery power, and IR sensors for track following.</p>
 
       <a class="btn" href="#top">Back to top</a>
     </div>
